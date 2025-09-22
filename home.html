@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        
+        <ul class="main-nav">
+            <li><a href="#">CATERINGZ</a></li>
+            <li class="hideOnMobile"><a href="Menu.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Testimony.html">Testimony</a></li>
+            <li class="hideOnMobile"><a href="Aboutus.html">About Us</a></li>
+            <li class="hideOnMobile"><a href="Register.html">Register</a></li>
+            <li onclick="hideSidebar()"><a href="#"><i class="fas fa-times"></i></a></li>
+         </ul>
+    </nav>
+
+    <!-- carousel -->
+    <div class="carousel">
+        <!-- list item -->
+        <div class="list">
+            <div class="item">
+                <img src="assets\rendang.jpg" alt="Beef Rendang">
+                <div class="content">
+                    <div class="paket">Sumatra Spice Extravaganza</div>
+                    <div class="title">Beef Rendang</div>
+                    <div class="topic">From Rp100.000 to Rp80.000</div>
+                    <div class="des">
+                        Slow-cooked beef simmered in coconut milk and a mixture of lemongrass, galangal, garlic, turmeric, ginger, and chilies until tender.
+                    </div>
+                    <div class="buttons">
+                        <button><a href="Register.html">Order</a></button>
+                        <button><a href="Menu.html">See More</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/NasiGoreng.png" alt="Nasi Goreng">
+                <div class="content">
+                    <div class="paket">Nusantara Picks</div>
+                    <div class="title">Nasi Goreng</div>
+                    <div class="topic">From Rp69.000 to Rp50.000</div>
+                    <div class="des">
+                        Traditional Indonesian fried rice with chicken, shrimp, and vegetables, topped with a fried egg.
+                    </div>
+                    <div class="buttons">
+                        <button><a href="Register.html">Order</a></button>
+                        <button><a href="Menu.html">See More</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/wedangronde.jpg" alt="Wedang Ronde">
+                <div class="content">
+                    <div class="paket">Javanese Heritage</div>
+                    <div class="title">Wedang Ronde</div>
+                    <div class="topic">From Rp45.000 to Rp30.000</div>
+                    <div class="des">
+                        Sweet glutinous rice balls filled with peanuts and served in a warm ginger syrup.
+                    </div>
+                    <div class="buttons">
+                        <button><a href="Register.html">Order</a></button>
+                        <button><a href="Menu.html">See More</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/tahutelur.jpg" alt="Tahu Telur">
+                <div class="content">
+                    <div class="paket">Javanese Heritage</div>
+                    <div class="title">Tahu Telur</div>
+                    <div class="topic">From Rp35.000 to Rp28.000</div>
+                    <div class="des">
+                        Fried tofu and eggs drizzled with sweet soy sauce and peanut sauce, garnished with bean sprouts.
+                    </div>
+                    <div class="buttons">
+                        <button><a href="Register.html">Order</a></button>
+                        <button><a href="Menu.html">See More</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- list thumbnail -->
+        <div class="thumbnail">
+            <div class="item">
+                <img src="assets/rendang.jpg" alt="Beef Rendang">
+                <div class="content">
+                    <div class="title">Beef Rendang</div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/NasiGoreng.png" alt="Nasi Goreng">
+                <div class="content">
+                    <div class="title">Nasi Goreng</div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/wedangronde.jpg" alt="Wedang Ronde">
+                <div class="content">
+                    <div class="title">Wedang Ronde</div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="assets/tahutelur.jpg" alt="Tahu Telur">
+                <div class="content">
+                    <div class="title">Tahu Telur</div>
+                </div>
+            </div>
+        </div>
+        <!-- next prev -->
+        <div class="arrows">
+            <button id="prev"><</button>
+            <button id="next">></button>
+        </div>
+        <!-- time running -->
+        <div class="time"></div>
+    </div>
+
+    <script src="app.js"></script>
+    
+    <section class="footer">
+        <div class="logo">
+            <img src="assets/logo.png" alt="logo">
+        </div>
+        <p>© All rights reserved. CATERINGZ Group 2024</p>
+        <p>Connect to our socials</p>
+        <div class="socials">
+            <div class="instagram">
+                <img src="assets/instagram.png" alt="Instagram logo">
+                <span>@CateringzFoods</span>
+            </div>
+            <div class="facebook">
+                <img src="assets/facebook.png" alt="Facebook logo">
+                <span>CateringzFoods</span>
+            </div>
+            <div class="x">
+                <img src="assets/X.png" alt="X logo">
+                <span>@CateringzWorld</span>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

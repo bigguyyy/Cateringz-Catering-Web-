@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="Register.css">
+    <script src="register.js" defer></script>
+</head>
+<body>
+    <img src="assets/banner-design-left.png" alt="Top Left Image" class="top-left-sticky">
+    <nav>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="main-nav">
+            <li><a href="Home.html">CATERINGZ</a></li>
+            <li class="hideOnMobile"><a href="Menu.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Testimony.html">Testimony</a></li>
+            <li class="hideOnMobile"><a href="Aboutus.html">About Us</a></li>
+            <li class="hideOnMobile"><a href="Register.html">Register</a></li>
+            <li class="close-icon" onclick="hideSidebar()"><a href="#"><i class="fas fa-times"></i></a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Register</h2>
+        <div class="table-container">
+            <form name="registration-form">
+                <h2>Registration</h2>
+                <div class="content">
+                    <div class="input-box">
+                        <label for="name">Full Name</label>
+                        <input type="text" placeholder="Enter full name" name="name" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="email">Email</label>
+                        <input type="email" placeholder="Enter your email" name="email" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="address">Address</label>
+                        <input type="address" placeholder="Enter your address" name="address" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="gender">Gender</label>
+                        <select name="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="input-box">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" placeholder="Enter Date of Birth" name="dob" required>
+                    </div>
+                    <div class="input-box privacy-checkbox">
+                        <input type="checkbox" id="privacyCheckbox" name="privacyCheckbox" required>
+                        <label for="privacyCheckbox">I agree to the privacy policy</label>
+                    </div>
+                </div>
+                <div class="button-container">
+                    <button type="submit" value="Register" name="Register">Register</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <section class="footer">
+        <div class="logo">
+            <img src="assets/logo.png" alt="logo">
+        </div>
+        <p>© All rights reserved. CATERINGZ Group 2024</p>
+        <p>Connect to our socials</p>
+        <div class="socials">
+            <div class="instagram">
+                <img src="assets/instagram.png" alt="Instagram logo">
+                <span>@CateringzFoods</span>
+            </div>
+            <div class="facebook">
+                <img src="assets/facebook.png" alt="Facebook logo">
+                <span>CateringzFoods</span>
+            </div>
+            <div class="x">
+                <img src="assets/X.png" alt="X logo">
+                <span>@CateringzWorld</span>
+            </div>
+        </div>
+    </section>
+    <img src="assets/banner-design-right.png" alt="Bottom Right Image" class="bottom-right-sticky">
+
+</body>
+</html>

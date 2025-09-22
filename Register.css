@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    color: white;
+    background-image: url("assets/registerbackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.5);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    font-weight: 550;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+.menu-icon {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-icon .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 3px 0;
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    height: 50px;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+nav a:hover {
+    background-color: #e8812d;
+}
+
+nav li:first-child {
+    margin-right: auto;
+}
+
+.main-nav.active {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+
+.main-nav.active li {
+    text-align: center;
+    margin: 10px 0;
+}
+
+@media screen and (max-width: 768px) {
+    .menu-icon {
+        display: flex;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+    }
+
+    .main-nav li {
+        width: 100%;
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+}
+
+.container {
+    padding: 64px 0 0 0;
+    flex-grow: 1;
+}
+.container h2 {
+    color: rgb(218, 218, 218);
+    padding: 5px;
+}
+.container p {
+    padding: 6px;
+    font-size: 16px;
+}
+h2 {
+    margin-top: 1em;
+    font-size: 2rem;
+    text-align: center;
+}
+h2 span {
+    color: orange;
+}
+.reservation-details {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 1em;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.7px;
+    line-height: 1.7rem;
+}
+.table-container {
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 1em;
+    margin-bottom: 2em;
+    box-shadow: 1px 1px 4px black;
+}
+.table-container h2 {
+    color: red;
+    font-size: 24px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    margin: 16px 8px;
+    border-bottom: 1px solid red;
+}
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.input-box {
+    width: 48%;
+    margin-bottom: 1em;
+}
+.input-box label {
+    display: block;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+.input-box input {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+.input-box select {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+.button-container {
+    margin-top: 1em;
+    text-align: center;
+}
+.button-container button {
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #aa076b, #61045f);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.button-container button:hover {
+    background-image: linear-gradient(to right, #61045f, #aa076b);
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        min-width: 200px;
+    }
+    .reservation-details {
+        padding: 1em;
+    }
+    .input-box {
+        width: 100%;
+    }
+    .table-container {
+        margin: 2em 1em;
+    }
+}
+
+.top-left-sticky, .bottom-right-sticky {
+    position: fixed; 
+}
+
+.top-left-sticky {
+    top: 0;
+    left: 0;
+    width: 30%;
+    max-width: 291px;
+}
+
+.bottom-right-sticky {
+    bottom: 0;
+    right: 0;
+    width: 30%;
+    max-width: 291px;
+}
+
+.input-box.privacy-checkbox {
+    margin-bottom: 15px;
+}
+
+.input-box.privacy-checkbox input[type="checkbox"] {
+    width: 20px; 
+    height: 20px; 
+    margin-right: 10px;
+}
+
+.input-box.privacy-checkbox label {
+    font-size: 14px;
+    color: #fff; 
+    cursor: pointer;
+    user-select: none;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Footer */
+.footer {
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.5);
+}
+.footer .logo img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+.footer p {
+    margin: 5px 0;
+}
+.footer .socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+.footer .socials div {
+    display: flex;
+    align-items: center;
+}
+.footer .socials img {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+}
+.footer .socials span {
+    font-size: 16px;
+    color: white;
+}
